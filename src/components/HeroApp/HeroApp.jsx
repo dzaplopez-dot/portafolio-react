@@ -1,5 +1,5 @@
 import './HeroApp.css'
-import foto from '../../assets/daniela.png'
+import { ProfileImageApp } from '../ProfileImageApp/ProfileImageApp'
 
 export const HeroApp = () => {
   return (
@@ -14,9 +14,7 @@ export const HeroApp = () => {
           <button>Contactarme</button>
         </a>
       </div>
-      <div className="hero-img">
-        <img src={foto} alt="Foto de perfil Daniela Zapata" />
-      </div>
+      <ProfileImageApp />
     </section>
   )
 }
