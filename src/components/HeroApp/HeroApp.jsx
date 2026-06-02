@@ -1,7 +1,7 @@
-import './Hero.css'
+import './HeroApp.css'
 import foto from '../../assets/daniela.png'
 
-export const Hero = () => {
+export const HeroApp = () => {
   return (
     <section id="home" className="hero">
       <div className="hero-text">
@@ -21,4 +21,4 @@ export const Hero = () => {
   )
 }
 
-export default Hero
+export default HeroApp

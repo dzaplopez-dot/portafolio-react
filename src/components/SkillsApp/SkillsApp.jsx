@@ -1,4 +1,4 @@
-import './Skills.css'
+import './SkillsApp.css'
 
 const skills = [
   {
@@ -15,7 +15,7 @@ const skills = [
   },
 ];
 
-export const Skills = () => {
+export const SkillsApp = () => {
   return (
     <section id="skills" className="skills">
       <h2>Habilidades</h2>
@@ -39,4 +39,4 @@ export const Skills = () => {
   )
 }
 
-export default Skills
+export default SkillsApp

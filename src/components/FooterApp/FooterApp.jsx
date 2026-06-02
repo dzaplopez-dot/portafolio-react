@@ -1,6 +1,6 @@
-import './Footer.css'
+import './FooterApp.css'
 
-export const Footer = () => {
+export const FooterApp = () => {
   return (
     <footer className="footer">
       <p>© 2026 Daniela Zapata López</p>
@@ -8,4 +8,4 @@ export const Footer = () => {
   )
 }
 
-export default Footer
+export default FooterApp

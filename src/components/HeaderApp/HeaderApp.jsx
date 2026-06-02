@@ -1,6 +1,6 @@
-import './Header.css'
+import './HeaderApp.css'
 
-export const Header = () => {
+export const HeaderApp = () => {
   return (
     <header className="header">
       <h1 className="logo">Daniela Zapata López</h1>
@@ -24,4 +24,4 @@ export const Header = () => {
   )
 }
 
-export default Header
+export default HeaderApp

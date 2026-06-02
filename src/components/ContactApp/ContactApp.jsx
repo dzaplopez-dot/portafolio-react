@@ -1,6 +1,6 @@
-import './Contact.css'
+import './ContactApp.css'
 
-export const Contact = () => {
+export const ContactApp = () => {
   return (
     <section id="contact" className="contact">
       <h2>Contacto</h2>
@@ -13,4 +13,4 @@ export const Contact = () => {
   )
 }
 
-export default Contact
+export default ContactApp

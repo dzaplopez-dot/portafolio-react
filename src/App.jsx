@@ -1,19 +1,19 @@
-import Header from './components/Header/Header'
-import Hero from './components/Hero/Hero'
-import About from './components/About/About'
-import Skills from './components/Skills/Skills'
-import Contact from './components/Contact/Contact'
-import Footer from './components/Footer/Footer'
+import { HeaderApp } from './components/HeaderApp/HeaderApp'
+import { HeroApp } from './components/HeroApp/HeroApp'
+import { AboutApp } from './components/AboutApp/AboutApp'
+import { SkillsApp } from './components/SkillsApp/SkillsApp'
+import { ContactApp } from './components/ContactApp/ContactApp'
+import { FooterApp } from './components/FooterApp/FooterApp'
 
 function App() {
   return (
     <>
-      <Header />
-      <Hero />
-      <About />
-      <Skills />
-      <Contact />
-      <Footer />
+      <HeaderApp />
+      <HeroApp />
+      <AboutApp />
+      <SkillsApp />
+      <ContactApp />
+      <FooterApp />
     </>
   )
 }

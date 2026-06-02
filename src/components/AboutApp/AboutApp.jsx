@@ -1,6 +1,6 @@
-import  "./About.css";
+import './AboutApp.css'
 
-export const About = () => {
+export const AboutApp = () => {
   return (
     <section id="about" className="about">
       <h2>Sobre mí</h2>
@@ -19,4 +19,4 @@ export const About = () => {
   )
 }
 
-export default About
+export default AboutApp
