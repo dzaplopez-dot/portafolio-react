@@ -1,0 +1,19 @@
+.contact {
+  background-color: #f2ede6;
+}
+
+.contact p {
+  font-size: 1rem;
+  color: #3d3530;
+  margin-bottom: 12px;
+}
+
+.contact a {
+  color: #5c4a3a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}

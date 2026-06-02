@@ -1,0 +1,11 @@
+.about {
+  background-color: #ffffff;
+}
+
+.about p {
+  font-size: 1rem;
+  color: #5a5248;
+  margin-bottom: 4px;
+  max-width: 680px;
+  line-height: 1.85;
+}
